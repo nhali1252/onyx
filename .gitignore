@@ -1,5 +1,6 @@
 # Build outputs
-dist/
+dist/*
+!dist/
 !dist/Onyx_Unlocker.exe
 build/
 *.spec

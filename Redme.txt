@@ -1,0 +1,23 @@
+open cmd on file path then run
+install python before do
+
+1. Install Python Dependencies:
+
+pip install -r requirements.txt
+
+Or install directly:
+
+pip install colorama
+
+2. Run the Script:
+
+python Unlock.py
+
+On Linux/macOS (make executable):
+
+chmod +x Unlock.py
+./Unlock.py
+
+On Windows:
+
+python Unlock.py

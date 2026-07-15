@@ -1,0 +1,60 @@
+Build directly on a Mac (recommended)
+
+The build_secure.py script is already cross‑platform. On a Mac, just:
+
+Install Python 3.9+ and dependencies:
+
+
+pip3 install customtkinter qrcode pillow requests flask flask-cors pyinstaller
+
+Place all files (onyx_unlocker.py, preload.so, abl.elf, etc.) in a folder.
+
+Run the build script:
+
+python3 build_secure.py
+
+The output is dist/Onyx_Unlocker.app – a self‑contained macOS application.
+
+The build script automatically detects macOS and uses --windowed to create a .app bundle.
+
+🐧 Linux Build Instructions
+1. Install required packages
+On Ubuntu/Debian:
+
+bash
+sudo apt update
+sudo apt install python3 python3-pip python3-tk
+pip3 install customtkinter qrcode pillow requests flask flask-cors pyinstaller
+2. Install Android Platform Tools (for ADB)
+bash
+sudo apt install android-tools-adb android-tools-fastboot
+3. Place all your files in one folder
+onyx_unlocker.py
+
+build_secure.py (the updated version)
+
+preload.so, abl.elf, onyx_gpt_both4.bin, bonito.img, gpt_both4.bin
+
+(No need for .exe or .dll files – they are not used on Linux)
+
+4. Make the build script executable and run it
+bash
+chmod +x build_secure.py
+python3 build_secure.py
+5. The output is dist/Onyx_Unlocker – run it
+bash
+chmod +x dist/Onyx_Unlocker
+./dist/Onyx_Unlocker
+🔧 Notes for Linux
+The app will use the system‑installed adb and fastboot (must be in PATH).
+
+The embedded files are the same as on Windows/macOS.
+
+The GUI uses tkinter – ensure python3-tk is installed.
+
+If you get an error about missing libxcb or similar, install the required X11 libraries:
+
+bash
+sudo apt install libxcb-xinerama0 libxcb-cursor0
+📦 Distribution
+You can share the dist/Onyx_Unlocker binary – it’s a single executable that includes all embedded files. The user must have adb and fastboot installed on their system.

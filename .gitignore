@@ -1,0 +1,20 @@
+# Build outputs
+dist/
+build/
+*.spec
+*.pyc
+__pycache__/
+
+# Temporary files
+onyx_loader.py
+licenses.db
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Sensitive config (if any)
+license_config.json

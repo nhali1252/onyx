@@ -1,0 +1,21 @@
+{
+  "14b0a84a4798bada089c41052d80fe04": {
+    "token_id": "14b0a84a4798bada089c41052d80fe04",
+    "user_id": "test_user",
+    "created": "2026-07-14T19:37:48.064485",
+    "expiry": "2026-07-14T21:37:48.064485",
+    "max_devices": 1,
+    "features": [
+      "all"
+    ],
+    "devices": [
+      "test_hardware"
+    ],
+    "is_active": true,
+    "is_one_time": true,
+    "used": true,
+    "session_id": "session_123",
+    "hours": 2,
+    "used_at": "2026-07-14T19:37:48.080084"
+  }
+}

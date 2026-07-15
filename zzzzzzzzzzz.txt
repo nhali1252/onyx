@@ -1,0 +1,45 @@
+before do anything 
+
+
+download stock rom 
+
+remove lockscreen 
+
+remove all Google account
+
+remove mi account 
+
+remove kernelsu if you use root exploit before
+( This step is important )
+
+enable adb
+
+install adb/Fastboot driver 
+
+
+don't worry about system destroyed massage it's normal after flash eng abl
+
+if boot img don't work probably try again 
+
+after boot show up (Failed to Find an Operating System!) wait a little bit like 5s and reboot to Fastboot and check bl state 
+
+if still locked reboot to Fastboot again and check or boot ubl file again
+
+after unlock success do step 6fix and reboot to recovery and format data 
+
+
+all credits
+
+@Littlenine for Main file
+
+@Devizure for miscape tool 
+https://codeberg.org/devizure/miscape
+
+@Ahmed_Shawky for testing 
+
+@ziadzero for make this little script 🙂🤍
+
+plz don't remove credits 🤍
+
+
+
